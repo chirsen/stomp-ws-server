@@ -1,3 +1,5 @@
+
+
 # stomp-ws-server
 
 ## 功能  
@@ -11,14 +13,14 @@
 ### 安装
 `npm install stomp-ws-server`
 ### 使用  
-在项目根目录下，创建server.js文件，内容：
+在项目根目录下，创建server.js文件，内容：
 ```
 var StompServer = require('stomp-ws-server');
 // 参数说明见config.js  
 var server = new StompServer({});
 ```
 运行server.js文件：
-`node server.js` 
+`node server.js`（默认监听端口为61614）
 
 ### 测试部分
 到test目录下，运行 `node server.js`， 然后访问[测试页](http://localhost:61614/index.html)
@@ -36,5 +38,3 @@ var StompServer = require('stomp-ws-server');
 6. 订阅了roomId的 服务器收到来自客户端的消息之后，再将消息发送给roomId对应的 各个客户端ID；  
 
 如上过程就完成了多个客户端之间的消息同步， 而如果客户端不产生交互信息的情况下，可以自己模拟假数据，定时发出
-
-
